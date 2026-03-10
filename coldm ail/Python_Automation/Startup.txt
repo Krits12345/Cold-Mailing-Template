@@ -1,0 +1,2 @@
+-- To start virtual env: source venv/bin/activate
+-- To make virtual env: python -m venv venv
